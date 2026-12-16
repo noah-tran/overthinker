@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developers.openai.com/schemas/codex/marketplace.json",
+  "name": "overthinker-marketplace",
+  "owner": "noah-tran",
+  "plugins": [
+    {
+      "name": "overthinker",
+      "source": "./",
+      "policy": "AVAILABLE"
+    }
+  ]
+}

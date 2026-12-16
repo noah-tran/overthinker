@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "overthinker-marketplace",
+  "version": "1.0.0",
+  "description": "Voices your inner overthinker in one continuous, escalating question (English & Vietnamese).",
+  "owner": {
+    "name": "noah-tran",
+    "email": "thanhnhan.uit@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "overthinker",
+      "description": "Voices the user's inner overthinker in one continuous, slightly heightened escalating question across work, money, health, weather, and relationships.",
+      "category": "productivity",
+      "author": {
+        "name": "noah-tran",
+        "email": "thanhnhan.uit@gmail.com"
+      },
+      "source": "./"
+    }
+  ]
+}
