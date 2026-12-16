@@ -5,18 +5,18 @@
 Real overthinking doesn't jump to *"I made a typo → I have to flee the country."* It hurts because every step connects **just plausibly enough** to ruin your afternoon.
 
 **Overthinker** adapts dynamically to what you feed it:
-- **Vague or minimal prompt?** It takes an **unexpected, sideways angle** across everyday life—borrowing subtle flavor from your context when it stings nicely, without clinging literally to your saved AI memory or workspace.
-- **Detailed, context-rich prompt?** It locks onto the **exact nerve** of your situation and **magnifies** the most realistic dominoes to a deadpan extreme.
-- **Unscripted length & rhythm:** Anything from a dry 1-line gut punch to a full snowballing paragraph—automatically mirroring **English** or **Vietnamese**.
+- **Vague or minimal prompt?** It uncovers an **unexpected blind spot**—100% realistic and grounded in your actual daily life/memory context, never impossible or cartoon-absurd.
+- **Detailed, context-rich prompt?** It locks onto the **exact nerve** of your situation and **magnifies** the most realistic dominoes to a deadpan peak.
+- **Unscripted length & rhythm:** Anything from a dry 1-line realization to a full snowballing paragraph—automatically mirroring **English** or **Vietnamese**.
 
 ---
 
 ## Examples
 
-### Tiếng Việt — Prompt ngắn/chung chung (Unexpected & cực ngắn)
+### Tiếng Việt — Prompt ngắn/chung chung (Unexpected blind-spot nhưng 100% có thật)
 **Prompt:** `/overthink Sáng nay đi làm không kẹt xe miếng nào luôn.`
 
-> Chắc chắn công ty vừa đổi lịch nghỉ lễ hoặc dời văn phòng sang quận khác từ tối qua mà email thông báo nằm gọn trong hòm Spam của mình rồi.
+> Khoan... đường thoáng bất thường giờ này khéo là tối qua trên group công ty có tin nhắn báo hôm nay cả tòa nhà cắt điện bảo trì chuyển sang WFH mà mình tắt thông báo đi ngủ sớm chưa đọc, lát chạy tới nơi đứng chơ vơ trước cửa khóa rồi lại lủi thủi ôm laptop quay xe về cho coi.
 
 ### Tiếng Việt — Prompt đủ ngữ cảnh (Sát thực tế & phóng đại dài hơi)
 **Prompt:** `/overthink Tự nhiên thấy đồng nghiệp thân thiết tạo một group chat mới có mặt hầu hết mọi người trong team nhưng lại không add mình vào.`
