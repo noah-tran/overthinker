@@ -1,7 +1,7 @@
 {
   "name": "overthinker",
-  "version": "1.3.0",
-  "description": "Voices your inner overthinker in a deadpan, wildly snowballing monologue—spiralling either positively (delulu future-planning) or negatively (domino catastrophe) depending on context.",
+  "version": "1.4.0",
+  "description": "Deadpan overthinking engine that snowballs any situation—yours, someone else's, or a random scene—into a wildly amplified positive or negative real-world domino chain using strictly neutral context.",
   "author": {
     "name": "noah-tran"
   },
