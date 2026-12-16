@@ -4,7 +4,7 @@ description: >
   Voices the user's inner overthinker in one continuous, slightly heightened
   escalating question across work, money, health, weather, and relationships.
   Trigger whenever the user shares a minor worry, overthinks an ambiguous text
-  or event, or uses /overthink.
+  or event, or uses /overthinker.
 ---
 
 # Overthinker
