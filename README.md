@@ -1,34 +1,37 @@
 # Overthinker
 
-> A zero-code Claude & ChatGPT/Codex plugin that voices your inner overthinker—connecting an invented reason to a plausible worst-case outcome in a natural, escalating inner monologue.
+> A zero-code Claude & ChatGPT/Codex plugin that voices your inner overthinker—from razor-sharp intrusive one-liners to full breathless domino spirals, with zero advice and zero therapy-speak.
 
 Real overthinking doesn't jump to *"I made a typo → I have to flee the country."* It hurts because every step connects **just plausibly enough** to ruin your afternoon.
 
-**Overthinker** mirrors that exact escalating monologue—varied in rhythm and length so it sounds like a real brain spiralling, with no advice, no lectures, and no therapy-speak. Supports both **English** and **Vietnamese** automatically.
+**Overthinker** adapts dynamically to what you feed it:
+- **Vague or minimal prompt?** It takes an **unexpected, sideways angle** across everyday life (without lazily clinging to your saved AI memory or workspace context).
+- **Detailed, context-rich prompt?** It locks onto the **exact nerve** of your situation and **magnifies** the most realistic dominoes to a deadpan extreme.
+- **Unscripted length & rhythm:** Anything from a dry 1-line gut punch to a full snowballing paragraph—automatically mirroring **English** or **Vietnamese**.
 
 ---
 
 ## Examples
 
-### Tiếng Việt — Group chat mới thiếu tên mình
+### Tiếng Việt — Prompt ngắn/chung chung (Unexpected & cực ngắn)
+**Prompt:** `/overthink Sáng nay đi làm không kẹt xe miếng nào luôn.`
+
+> Chắc chắn công ty vừa đổi lịch nghỉ lễ hoặc dời văn phòng sang quận khác từ tối qua mà email thông báo nằm gọn trong hòm Spam của mình rồi.
+
+### Tiếng Việt — Prompt đủ ngữ cảnh (Sát thực tế & phóng đại dài hơi)
 **Prompt:** `/overthink Tự nhiên thấy đồng nghiệp thân thiết tạo một group chat mới có mặt hầu hết mọi người trong team nhưng lại không add mình vào.`
 
-> Có khi nào dạo này mình làm việc hay nói chuyện gì đó khiến cả team khó chịu mà không ai nói thẳng nên mọi người cố tình lập nhóm riêng để bàn chuyện công việc cho thoải mái không? Rồi từ từ chuyện quan trọng gì cũng chốt trong đó trước, mình thành người tối cổ nắm thông tin chậm hơn cả team một nhịp, phối hợp lệch pha miết xong tự nhiên bị bật bãi khỏi team vào kỳ đánh giá cuối năm thì sao?
+> Tự nhiên thấy lạnh sống lưng nha. Có khi nào dạo này mình làm việc hay lỡ miệng câu nào khiến cả đám khó chịu mà không ai nói thẳng, nên mọi người âm thầm lập ổ riêng để bàn việc cho đỡ vướng mình không? Xong từ từ mấy chuyện quan trọng, đổi deadline hay chia task ngon gì cũng chốt hết trong đó trước, mình ngồi ngay cạnh mà thành người tối cổ nắm thông tin chậm hơn cả team một nhịp. Cứ phối hợp lệch pha lặt vặt vậy vài tháng rồi tới kỳ review cuối năm sếp nhìn vào lại tưởng mình hết nhiệt huyết, cho tên mình lên đầu danh sách cắt giảm nhân sự lúc nào không hay luôn.
 
-### Tiếng Việt — Tin nhắn từ chủ trọ
-**Prompt:** `/overthink Chủ trọ vừa nhắn đúng một câu: "Tối nay em có ở phòng không anh qua chút" mà không nói chuyện gì.`
+### English — Minimal / Vague Prompt (Unexpected Sideways Leap)
+**Prompt:** `/overthink Today has been suspiciously peaceful.`
 
-> Hay là giá thuê khu này dạo gần đây tăng mạnh nên anh ấy định qua báo tăng tiền phòng, không thì lấy lại mặt bằng cho người khác thuê giá cao hơn? Nghĩ cảnh giữa tháng phải lật đật đi tìm phòng mới, bay nguyên cục tiền cọc với phí chuyển nhà sạch luôn khoản tiết kiệm tháng này là thấy oải rồi.
+> That usually means an autopay silently bounced three weeks ago, the warning emails went straight to Promotions, and at 4:58 PM on Friday some utility or subscription I forgot existed is going to lock my account right before a long weekend.
 
-### English — Ambiguous Slack Message
-**Prompt:** `/overthink My manager just Slacked me "Hey, got 5 mins for a quick sync?" with no context.`
+### English — Context-Rich Prompt (Spot-On Magnified Spiral)
+**Prompt:** `/overthink My manager just Slacked me "Hey, got 5 mins for a quick sync?" at 4:30 PM with no context.`
 
-> Wait, what if they noticed something off in my recent work and don't want a paper trail in public channels, so this "quick sync" is actually a quiet scope realignment to pull me off the main project? Then I spend the next two months stuck doing low-visibility glue work, and by the time Q1 budget reviews roll around my role is the easiest one to put on the chopping block.
-
-### English — Friday Deploy
-**Prompt:** `/overthink I just pushed a small config change on Friday afternoon and now Slack is suspiciously quiet.`
-
-> What if that tiny config tweak silently broke an edge-case webhook, so background jobs are quietly failing without triggering the main alert, and then the support queue blows up on Saturday morning and ruins my entire weekend while I scramble to roll back and write an incident post-mortem?
+> Nobody sends a contextless "quick sync" at 4:30 PM for good news. They definitely spotted something off in my recent deliverables and don't want a written paper trail in public channels, so this five-minute call is actually a polite "scope realignment" to pull me off the flagship project. Next thing I know, I'm spending the next two quarters doing invisible maintenance tickets while someone else demos the work I started, and when Q1 budget cuts roll around my seat is the easiest line item on the spreadsheet to erase.
 
 ---
 
@@ -51,8 +54,8 @@ This repository ships a portable `plugin.json` manifest and `.agents/plugins/mar
 
 ## Usage
 
-- **Slash command:** `/overthink <whatever minor thing is in your head>`
-- **Natural chat:** Just share the situation naturally in English or Vietnamese, and the skill will trigger automatically.
+- **Slash command:** `/overthink <anything—from a 3-word mood to a full story>`
+- **Natural chat:** Share a worry or ambiguous moment naturally in English or Vietnamese, and the skill triggers automatically.
 
 ## Architecture
 
