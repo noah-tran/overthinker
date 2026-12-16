@@ -1,8 +1,8 @@
 {
   "$schema": "https://developers.openai.com/schemas/codex/plugin.json",
   "name": "overthinker",
-  "version": "1.4.1",
-  "description": "Voices an inner overthinker in a natural, deadpan monologue—deducing what happens next directly from prompt context (positively or negatively) with zero stored memory bleed (English & Vietnamese).",
+  "version": "1.4.2",
+  "description": "Voices an inner overthinker in a concise, bone-dry deadpan monologue—deducing what happens next directly from prompt context with zero stored memory bleed (English & Vietnamese).",
   "skills": "./skills/",
   "extensions": {
     "com.openai": {

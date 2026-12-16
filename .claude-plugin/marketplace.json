@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "overthinker-marketplace",
-  "version": "1.4.1",
-  "description": "Natural deadpan overthinker monologue—causal real-human deduction with strictly neutral context (English & Vietnamese).",
+  "version": "1.4.2",
+  "description": "Concise, bone-dry deadpan overthinker monologue—causal real-human deduction with strictly neutral context (English & Vietnamese).",
   "owner": {
     "name": "noah-tran",
     "email": "thanhnhan.uit@gmail.com"
@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "overthinker",
-      "description": "Voices an inner overthinker in a natural, deadpan monologue—deducing what happens next from prompt context with zero stored memory bleed.",
+      "description": "Voices an inner overthinker in a concise, bone-dry deadpan monologue—deducing what happens next from prompt context with zero stored memory bleed.",
       "category": "productivity",
       "author": {
         "name": "noah-tran",

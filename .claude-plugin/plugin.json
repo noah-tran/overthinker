@@ -1,7 +1,7 @@
 {
   "name": "overthinker",
-  "version": "1.4.1",
-  "description": "Voices an inner overthinker in a natural, deadpan monologue—deducing what happens next directly from your prompt's context (positively or negatively) with zero stored personal-memory bleed.",
+  "version": "1.4.2",
+  "description": "Voices an inner overthinker in a concise, bone-dry deadpan monologue—deducing what happens next directly from your prompt's context with zero stored personal-memory bleed.",
   "author": {
     "name": "noah-tran"
   },
