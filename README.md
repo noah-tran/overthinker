@@ -1,37 +1,38 @@
 # Overthinker
 
-> A zero-code Claude & ChatGPT/Codex plugin that voices your inner overthinker—from razor-sharp intrusive one-liners to full breathless domino spirals, with zero advice and zero therapy-speak.
+> A zero-code Claude & ChatGPT/Codex plugin that voices your inner overthinker—snowballing tiny moments into massive (yet terrifyingly possible) negative catastrophes or full-blown positive "delulu" life plans, with zero advice and zero therapy-speak.
 
-Real overthinking doesn't jump to *"I made a typo → I have to flee the country."* It hurts because every step connects **just plausibly enough** to ruin your afternoon.
+Real overthinking doesn't stop at a mild worry—and it isn't always negative either. One dry *"ok."* text spirals into social exile, while one casual compliment spirals into mentally spending money you haven't earned yet and planning how to stay humble when you're famous.
 
-**Overthinker** adapts dynamically to what you feed it:
-- **Vague or minimal prompt?** It uncovers an **unexpected blind spot**—100% realistic and grounded in your actual daily life/memory context, never impossible or cartoon-absurd.
-- **Detailed, context-rich prompt?** It locks onto the **exact nerve** of your situation and **magnifies** the most realistic dominoes to a deadpan peak.
-- **Unscripted length & rhythm:** Anything from a dry 1-line realization to a full snowballing paragraph—automatically mirroring **English** or **Vietnamese**.
+**Overthinker** calibrates dynamically to every prompt:
+- **Locks onto your prompt's exact context** and blows both the **domino process** and **final outcome** wide open (~9.5/10 real-world escalation, zero impossible sci-fi leaps).
+- **Positive OR negative spirals:** Catastrophizes friction and ambiguity, or wildly over-extrapolates tiny wins and promising signals into grand future plans.
+- **Neutral-personal voice (~40% personal context / ~60% universal realism):** Feels eerily relatable without obsessively reciting your saved AI memory.
+- **Unscripted length & rhythm:** From razor-sharp 1-line leaps to breathless multi-beat monologues, in **English** or **Vietnamese** automatically.
 
 ---
 
 ## Examples
 
-### Tiếng Việt — Prompt ngắn/chung chung (Unexpected blind-spot nhưng 100% có thật)
-**Prompt:** `/overthink Sáng nay đi làm không kẹt xe miếng nào luôn.`
+### Tiếng Việt — Phóng đại tiêu cực (Tin nhắn cụt lủn lúc chiều muộn)
+**Prompt:** `/overthink Sếp vừa nhắn đúng một câu "Sáng mai lên sớm anh trao đổi riêng xíu nhé" xong offline luôn.`
 
-> Khoan... đường thoáng bất thường giờ này khéo là tối qua trên group công ty có tin nhắn báo hôm nay cả tòa nhà cắt điện bảo trì chuyển sang WFH mà mình tắt thông báo đi ngủ sớm chưa đọc, lát chạy tới nơi đứng chơ vơ trước cửa khóa rồi lại lủi thủi ôm laptop quay xe về cho coi.
+> Tầm này mà "trao đổi riêng" không kèm nội dung cộng thêm quả offline ngay lập tức để khỏi bị hỏi lại thì chắc chắn có biến lớn rồi. Khéo tuần trước mình xử lý sót một chi tiết nào đó bên phía khách hàng, bên kia không thèm báo trực tiếp cho mình mà leo thẳng lên phàn nàn với ban giám đốc, chiều nay sếp vừa bị gọi vào phòng họp chất vấn căng đét nên giờ mới gom hết hồ sơ chờ sáng mai đối chất một thể. Sáng mai bước vô phòng họp khéo có sẵn cả HR ngồi mở laptop chờ ghi biên bản, nhẹ thì bị rút toàn bộ quyền phụ trách dự án chính đẩy qua ngồi dọn việc tồn không tên tuổi, nặng thì ăn ngay cái lộ trình PIP thử thách 30 ngày rồi cuốn gói tìm việc mới đúng ngay mùa thị trường đóng băng tuyển dụng, bay sạch quỹ dự phòng nửa năm trong chớp mắt.
 
-### Tiếng Việt — Prompt đủ ngữ cảnh (Sát thực tế & phóng đại dài hơi)
-**Prompt:** `/overthink Tự nhiên thấy đồng nghiệp thân thiết tạo một group chat mới có mặt hầu hết mọi người trong team nhưng lại không add mình vào.`
+### Tiếng Việt — Phóng đại tích cực / "Delulu" (Một tín hiệu nhỏ xíu)
+**Prompt:** `/overthink Mới đăng thử cái side project làm chơi cuối tuần lên mạng mà tự nhiên có 3 người lạ vào hỏi mua bản Pro luôn.`
 
-> Tự nhiên thấy lạnh sống lưng nha. Có khi nào dạo này mình làm việc hay lỡ miệng câu nào khiến cả đám khó chịu mà không ai nói thẳng, nên mọi người âm thầm lập ổ riêng để bàn việc cho đỡ vướng mình không? Xong từ từ mấy chuyện quan trọng, đổi deadline hay chia task ngon gì cũng chốt hết trong đó trước, mình ngồi ngay cạnh mà thành người tối cổ nắm thông tin chậm hơn cả team một nhịp. Cứ phối hợp lệch pha lặt vặt vậy vài tháng rồi tới kỳ review cuối năm sếp nhìn vào lại tưởng mình hết nhiệt huyết, cho tên mình lên đầu danh sách cắt giảm nhân sự lúc nào không hay luôn.
+> Mới đăng chưa kịp chạy quảng cáo đồng nào mà đã có tận 3 người lạ tự mò vào hỏi xuống tiền thì chứng tỏ mình vừa chạm trúng mỏ vàng nhu cầu thị trường mà chưa ai khai thác rồi. Đà này cuối tuần gắn cổng thanh toán xong khéo đơn nổ đều đặn mỗi ngày vài chục khách, tháng sau truyền miệng lan sang mấy cộng đồng nước ngoài là doanh thu recurring vượt gấp đôi lương cứng hiện tại. Tới quý sau chắc phải đau đầu tính chuyện mở công ty pháp nhân riêng, thuê kế toán thuế rồi tập dượt sẵn kịch bản ngồi viết tâm thư xin nghỉ việc sao cho khiêm tốn tinh tế mà không làm đồng nghiệp chạnh lòng, chưa kể phải đổi luôn chỗ ở có phòng làm việc cách âm riêng để tối còn họp với khách quốc tế cho ra dáng founder.
 
-### English — Minimal / Vague Prompt (Unexpected Sideways Leap)
-**Prompt:** `/overthink Today has been suspiciously peaceful.`
+### English — Negative Escalation (Vague / Suspiciously Quiet Context)
+**Prompt:** `/overthink Today at work has been suspiciously quiet and nobody has pinged me since 10 AM.`
 
-> That usually means an autopay silently bounced three weeks ago, the warning emails went straight to Promotions, and at 4:58 PM on Friday some utility or subscription I forgot existed is going to lock my account right before a long weekend.
+> Six hours of radio silence on a weekday is never peace—that's an active containment zone. Either an emergency re-org meeting has been running behind closed doors all afternoon with everyone whose role survives next quarter, or somebody uncovered a quiet disaster in last week's release and spun up a private war-room channel specifically without me so they can audit my commits uninterrupted. By 9 AM tomorrow my calendar is going to magically clear itself of recurring meetings, half my shared doc permissions will quietly downgrade to View Only, and I'll be updating my resume over lukewarm coffee by Friday afternoon.
 
-### English — Context-Rich Prompt (Spot-On Magnified Spiral)
-**Prompt:** `/overthink My manager just Slacked me "Hey, got 5 mins for a quick sync?" at 4:30 PM with no context.`
+### English — Positive Escalation (Tiny Compliment / Signal)
+**Prompt:** `/overthink The VP casually reacted with a fire emoji on my slide deck in the public channel.`
 
-> Nobody sends a contextless "quick sync" at 4:30 PM for good news. They definitely spotted something off in my recent deliverables and don't want a written paper trail in public channels, so this five-minute call is actually a polite "scope realignment" to pull me off the flagship project. Next thing I know, I'm spending the next two quarters doing invisible maintenance tickets while someone else demos the work I started, and when Q1 budget cuts roll around my seat is the easiest line item on the spreadsheet to erase.
+> A public fire emoji from a VP who barely types three words a month is basically an unofficial coronation. Everyone in leadership just saw my name co-signed at the executive level, which means my deck is definitely getting forwarded into the board prep folder tonight, and next month I'm getting pulled straight into leading the cross-org flagship initiative skipping two whole layers of middle management. Honestly I need to start pacing myself right now so when the fast-track promotion and equity refresh land mid-year, I don't accidentally let lifestyle creep talk me into signing a lease I have to work 70-hour weeks to maintain.
 
 ---
 
@@ -54,8 +55,8 @@ This repository ships a portable `plugin.json` manifest and `.agents/plugins/mar
 
 ## Usage
 
-- **Slash command:** `/overthink <anything—from a 3-word mood to a full story>`
-- **Natural chat:** Share a worry or ambiguous moment naturally in English or Vietnamese, and the skill triggers automatically.
+- **Slash command:** `/overthink <anything—a tiny win, an ominous text, or a full story>`
+- **Natural chat:** Share a worry, subtle flex, or ambiguous moment naturally in English or Vietnamese, and the skill triggers automatically.
 
 ## Architecture
 

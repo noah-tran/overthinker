@@ -1,8 +1,8 @@
 {
   "$schema": "https://developers.openai.com/schemas/codex/plugin.json",
   "name": "overthinker",
-  "version": "1.2.2",
-  "description": "Voices your inner overthinker in one continuous, slightly heightened escalating question across work, money, health, weather, and relationships (English & Vietnamese).",
+  "version": "1.3.0",
+  "description": "Voices your inner overthinker in a deadpan, wildly snowballing monologue—spiralling either positively or negatively depending on context (English & Vietnamese).",
   "skills": "./skills/",
   "extensions": {
     "com.openai": {
