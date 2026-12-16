@@ -1,38 +1,38 @@
 # Overthinker
 
-> A zero-code Claude & ChatGPT/Codex plugin that snowballs any situation—yours, someone else's, or a passing observation—into a deadpan, wildly amplified positive or negative real-world domino chain, with zero personal-memory bleed and zero therapy-speak.
+> A zero-code Claude & ChatGPT/Codex plugin that voices an inner overthinker in a natural, deadpan monologue—deducing what happens next directly from human nature and your prompt's context, with zero personal-memory bleed and zero therapy-speak.
 
-Real overthinking doesn't stop at a mild guess—and it doesn't just happen to your own problems either. One friend quietly archiving Instagram photos turns into a full forensic breakup theory, one dry *"ok."* text spirals into workplace exile, and one tiny compliment spirals into mentally planning how to stay humble once you're rich.
+Real overthinking doesn't invent random movie subplots (*"không vẽ chuyện"*). It hurts—and makes you laugh—because every step is deduced straight from how people actually behave, carrying a tiny moment three months down the timeline to an uncomfortably real conclusion.
 
-**Overthinker** calibrates dynamically to every prompt:
-- **100% neutral, self-contained context:** Never injects your saved AI memory, profile, or workspace details into its hypotheses—works seamlessly whether you're overthinking your own moment, **someone else's drama**, or a random everyday scene.
-- **Locks onto the prompt's exact context** and blows both the **domino process** and **final outcome** wide open (~9.5/10 real-world escalation, zero impossible sci-fi leaps).
-- **Positive OR negative spirals:** Catastrophizes friction and sketchy signals, or wildly over-extrapolates tiny wins and green flags into grand future plans.
-- **Unscripted length & rhythm:** From razor-sharp 1-line reads to breathless multi-beat spirals, in **English** or **Vietnamese** automatically.
+**Overthinker** calibrates naturally to every prompt:
+- **Causal deduction, never random drama:** Every beat grows organically out of the prompt's own mechanics and human psychology—whether spiralling **negatively** or **positively ("delulu" future-planning)**.
+- **Personal deadpan voice, 100% neutral context:** Keeps an intimate, observational inner-monologue voice while injecting **zero** saved AI memory/profile trivia—working cleanly for your own thoughts, someone else's situation, or a passing observation.
+- **Amplified timeline & outcome:** Follows both the intermediate process and the final consequence all the way to the stinging (or wildly over-planned) end state.
+- **Unscripted length & rhythm:** From dry 1-line reads to full multi-beat monologues, in **English** or **Vietnamese** automatically.
 
 ---
 
 ## Examples
 
-### Tiếng Việt — Chuyện của người khác / Phóng đại tiêu cực
-**Prompt:** `/overthink Thằng bạn thân tự nhiên ẩn hết ảnh chụp chung với người yêu trên Instagram nhưng hỏi thì bảo không có gì đâu.`
+### Tiếng Việt — Suy diễn tự nhiên từ tâm lý tập thể (Ngữ cảnh trung tính)
+**Prompt:** `/overthink Tôi tạo một hub để collect idea của mọi người trong team để phát triển app.`
 
-> Mở miệng bảo "không có gì" mà tay đã lẳng lặng ẩn sạch ảnh đôi thì 100% là vừa có một trận cãi nhau chí mạng chạm đúng vạch đỏ rồi, chỉ là chưa ai chịu nói chữ chia tay trước cho đỡ mang tiếng phũ thôi. Kiểu này hai bên đang vào thế chiến tranh lạnh xem ai lì hơn, xong vài bữa nữa một trong hai người đi cà phê xả stress với "bạn khác giới chỉ nói chuyện hợp gu", người kia soi thấy story bóng gió là bùng nổ thành drama đấu tố dài tập kéo cả hội bạn chung vào thế phải chọn phe, cuối năm đám cưới dự định coi như bay màu còn nhóm bạn thân tan đàn xẻ nghé không ai dám rủ ai đi nhậu nữa.
+> Gửi link vô channel xong, mọi người thả 👍 với 🔥 đầy bên dưới, rồi không ai điền. Ai cũng nghĩ để mai rảnh rồi ghi cho kỹ, mà cái "mai" đó thì không bao giờ tới. Hai tuần sau mở ra hub có đúng ba ý tưởng, hai cái là tự mình ghi mồi trước, cái còn lại là một người viết đại hai dòng cho mình đỡ quê. Rồi bên làm sản phẩm hỏi rất nhẹ nhàng: "Cái hub này có nối vô quy trình làm roadmap hiện tại không, hay ý tưởng mọi người vẫn gửi qua kênh cũ?" Tự nhiên từ chuyện muốn làm cái gì đó chung cho team lại thành ra như đang lấn sân qua việc người khác. Từ đó ai có ý gì hay vẫn nhắn thẳng chỗ cũ như trước, tới quý sau có đúng một ý nằm trong hub từ hồi đầu lại được đưa vào roadmap qua đường khác dưới tên người khác — còn cái link hub vẫn nằm im trên thanh bookmark, lâu lâu chỉ còn đúng một mình người tạo bấm mở ra coi.
 
 ### Tiếng Việt — Phóng đại tích cực / "Delulu" (Tín hiệu nhỏ xíu)
-**Prompt:** `/overthink Quán bún bò mới mở đầu hẻm sáng nay tự nhiên có một ông nhìn giống food reviewer tới quay clip gật gù lia lịa.`
+**Prompt:** `/overthink Mới đăng thử cái side project làm chơi cuối tuần lên mạng mà tự nhiên có 3 người lạ vào hỏi mua bản Pro luôn.`
 
-> Quả gật gù lia lịa trước ống kính này mà lên sóng TikTok tối nay ăn xu hướng triệu view là sáng mai nguyên con hẻm kẹt cứng shipper đứng xếp hàng lấy số từ 6 giờ sáng cho coi. Tới tháng sau chủ quán không kịp múc nước lèo phải thuê thêm mặt bằng hai căn kế bên đập thông tường, cuối năm đóng gói công thức bán nhượng quyền thương hiệu khắp thành phố rồi lên báo chia sẻ hành trình khởi nghiệp từ một nồi nước hầm xương đầu hẻm luôn chứ đùa.
+> Mới quăng lên chưa kịp viết nổi trang giới thiệu đàng hoàng mà đã có ba người lạ tự nhắn hỏi chỗ trả tiền, tức là cái nỗi đau này ngoài kia đang có cả ngàn người âm thầm chịu đựng mà chưa ai giải quyết tới nơi tới chốn. Cuối tuần gắn cổng thanh toán xong kiểu gì cũng bắt đầu có đơn rỉ rả mỗi sáng thức dậy, vài tuần nữa lọt mắt một người có tiếng trong ngành share lại là lượng đăng ký tăng dựng đứng vượt luôn lương đi làm hằng tháng. Tới lúc đó lại phải lọ mọ tìm hiểu thủ tục mở pháp nhân đóng thuế, tập từ chối khéo mấy lời mời mua lại giá rẻ, rồi ngồi soạn trước trong đầu bài thông báo nghỉ việc sao cho vừa chân thành vừa khiêm tốn để ngày cuối ở công ty không ai thấy mình đổi đời nhanh quá mà chạnh lòng.
 
-### English — Third-Party Situation / Negative Escalation
+### English — Third-Party Observation (Causal Workplace Deduction)
 **Prompt:** `/overthink A coworker who never dresses up suddenly came into the office on a Tuesday wearing a full blazer and took a 45-minute "dentist appointment" at 11 AM.`
 
-> Nobody wears a tailored blazer to get a cavity filled at 11 AM on a Tuesday—that is a final-round executive panel interview three blocks away. Within two weeks they're dropping a polite two-weeks' notice email, which is going to trigger an immediate domino wave of three other burned-out people on their team realizing the lifeboats are launching, leaving management scrambling in full panic mode while the remaining holdouts quietly inherit four people's workloads with a "temporary title adjustment" and zero extra pay.
+> Nobody puts on a structured blazer for an 11 AM cavity filling—that's a final-round interview three blocks away, timed right before lunch so nobody notices the extra fifteen minutes of commute. In about ten days a very polite calendar invite titled "Quick Catch-Up" is landing on their manager's schedule, followed two weeks later by a farewell thread full of heart emojis while the rest of the team quietly realizes nobody is backfilling the headcount and their orphaned quarterly OKRs are about to get "temporarily redistributed" across everyone left standing.
 
 ### English — Positive Escalation (Tiny Signal)
-**Prompt:** `/overthink My friend casually sent one cold email pitching an idea and the CEO replied "Interesting, let's chat Thursday" within four minutes.`
+**Prompt:** `/overthink The VP casually reacted with a fire emoji on my slide deck in the public channel.`
 
-> A four-minute reply directly from a CEO's inbox means that email landed right in the middle of an active board-level headache they were already desperate to throw budget at. Thursday's "quick chat" is turning straight into a custom consulting retainer on the spot, within six months they're getting acqui-hired to run an entire new division with a signing bonus they don't even know how to park safely, and by next summer the rest of the group chat will have to book thirty minutes through an executive assistant just to grab iced coffee with them.
+> A public fire emoji from an executive who barely types three words a month doesn't just vanish—every director in that channel just mentally updated where my name sits on the talent radar. Tonight that deck gets forwarded into a leadership prep folder without me even knowing, next month I'm getting pulled into a cross-functional room two levels above my pay grade "just to share perspective," and by mid-year I'm going to be stuck trying to look casual while negotiating scope on a flagship initiative I accidentally inherited off one good slide.
 
 ---
 
@@ -55,8 +55,8 @@ This repository ships a portable `plugin.json` manifest and `.agents/plugins/mar
 
 ## Usage
 
-- **Slash command:** `/overthink <any situation—yours, a friend's, a coworker's, or a random scene>`
-- **Natural chat:** Share a situation, subtle flex, or ambiguous moment naturally in English or Vietnamese, and the skill triggers automatically.
+- **Slash command:** `/overthink <any situation—yours, a coworker's, or a passing thought>`
+- **Natural chat:** Share a situation, tiny win, or ambiguous moment naturally in English or Vietnamese, and the skill triggers automatically.
 
 ## Architecture
 

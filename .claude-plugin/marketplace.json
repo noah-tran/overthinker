@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "overthinker-marketplace",
-  "version": "1.4.0",
-  "description": "Deadpan overthinking engine with strictly neutral context—positive or negative real-world domino spirals (English & Vietnamese).",
+  "version": "1.4.1",
+  "description": "Natural deadpan overthinker monologue—causal real-human deduction with strictly neutral context (English & Vietnamese).",
   "owner": {
     "name": "noah-tran",
     "email": "thanhnhan.uit@gmail.com"
@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "overthinker",
-      "description": "Snowballs any situation—yours or someone else's—into a wildly amplified positive or negative real-world domino chain using strictly neutral context.",
+      "description": "Voices an inner overthinker in a natural, deadpan monologue—deducing what happens next from prompt context with zero stored memory bleed.",
       "category": "productivity",
       "author": {
         "name": "noah-tran",
