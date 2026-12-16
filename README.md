@@ -5,7 +5,7 @@
 Real overthinking doesn't jump to *"I made a typo → I have to flee the country."* It hurts because every step connects **just plausibly enough** to ruin your afternoon.
 
 **Overthinker** adapts dynamically to what you feed it:
-- **Vague or minimal prompt?** It takes an **unexpected, sideways angle** across everyday life (without lazily clinging to your saved AI memory or workspace context).
+- **Vague or minimal prompt?** It takes an **unexpected, sideways angle** across everyday life—borrowing subtle flavor from your context when it stings nicely, without clinging literally to your saved AI memory or workspace.
 - **Detailed, context-rich prompt?** It locks onto the **exact nerve** of your situation and **magnifies** the most realistic dominoes to a deadpan extreme.
 - **Unscripted length & rhythm:** Anything from a dry 1-line gut punch to a full snowballing paragraph—automatically mirroring **English** or **Vietnamese**.
 
